@@ -110,7 +110,7 @@ Artifacts: MD / HTML / JSON + Metrics
 
 ### Team Working Agreement
 
-[Team Working Agreement ]() | <a id="raw-url" href="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Team_Working_Agreement.docx">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement ]() | <a https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Team_Working_Agreement.docx</a>
 
 
 ***
