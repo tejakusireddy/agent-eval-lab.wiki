@@ -14,25 +14,25 @@ A production-grade framework for automated evaluation and red-teaming of AI agen
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="Link to Koushika's photo on github" width="250"><br />
+      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Koushika.jpeg" width="250"><br />
       Koushika Chappidi (<a href="mailto:kc71419n@pace.edu">kc71419n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="Link to Sreenitha's photo on github" width="250"><br />
+      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Sreenitha.jpeg" width="250"><br />
       Sreenitha Rayapuraju (<a href="mailto:sr28871n@pace.edu">sr28871n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="Link to Harshitha's photo on github" width="250"><br />
+      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Harshitha.jpeg" width="250"><br />
       Harshitha Reddy Mannemala (<a href="mailto:hm05960n@pace.edu">hm05960n@pace.edu</a>)
     </td>
   </tr>
   <tr>
     <td align="center" valign="center">
-      <img src="Link to Sai Teja's photo on github" width="250"><br />
+      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Teja.jpeg" width="250"><br />
       Sai Teja Kusireddy (<a href="mailto:">sk54329n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="Link to Veera Sai Akshitha's photo on github" width="250"><br />
+      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Akshitha.jpeg" width="250"><br />
       Veera Sai Akshitha Punyamanthula (<a href="mailto:vp64346n@pace.edu">vp64346n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
@@ -104,18 +104,13 @@ Artifacts: MD / HTML / JSON + Metrics
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]() 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 1 Presentation Video]() <a> https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%20Video%20.mp4 </a>
 
-
-### Sprint Burndown Charts and Completed Tasks
-
-1. [Sprint 1 Completed Tasks]()
+2. [View Deliverable 1 Presentation Slides]() <a> https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%209.pptx </a>
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Team_Working_Agreement.docx">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement ]() | <a id="raw-url" href="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Team_Working_Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
