@@ -100,13 +100,18 @@ Artifacts: MD / HTML / JSON + Metrics
 ***
 
 
-## CS691 - Fall 2022 Deliverables
-
+## CS691 - Spring 2026 Deliverables
 
 ### Presentations (Sprint Reviews)
+#### Sprint 0 
+>Jan 28, 2026 - Feb 18, 2026 
 1. [Watch Deliverable 1 Presentation Video]() <a> https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%20Video%20.mp4 </a>
 
 2. [View Deliverable 1 Presentation Slides]() <a> https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%209.pptx </a>
+
+#### Sprint 1 
+>Feb 25, 2026 - Mar 11, 2026
+ 
 
 ### Team Working Agreement
 
