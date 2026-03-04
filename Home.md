@@ -131,8 +131,7 @@ Artifacts: MD / HTML / JSON + Metrics
 
 ### Team Working Agreement
 
-[Team Working Agreement ]() | <a https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Team_Working_Agreement.docx</a>
-
+[Team Working Agreement ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Team_Working_Agreement.docx) 
 
 ***
 
