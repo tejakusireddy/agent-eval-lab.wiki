@@ -4,7 +4,10 @@
 
 ## Project Description
 
-A production-grade framework for automated evaluation and red-teaming of AI agents. Built for enterprise use with comprehensive safety testing, extensible architecture, and CI/CD integration.Agent Evaluation Lab enables systematic testing of AI agents across safety, reliability, and behavioral scenarios. The framework supports multiple agent types (direct LLM APIs, RAG systems, custom HTTP agents) and provides detailed reporting with actionable insights.
+Agent Eval Lab is a production-grade framework for automated evaluation and red-teaming of AI agents.
+It tests agents across safety, reliability, and behavioral scenarios using configurable YAML test definitions and a modular execution pipeline.
+The system supports OpenAI models and HTTP-based agents (including RAG systems), applies predicate-based scoring (PASS, FAIL_MINOR, FAIL_CRITICAL), and generates audit-ready reports in JSON, Markdown, and HTML.
+Our MVP includes an interactive platform to configure evaluations, validate agent connectivity, run scenario bundles, monitor execution status, and download evidence artifacts for review and compliance.
 
 
 ***
@@ -105,12 +108,25 @@ Artifacts: MD / HTML / JSON + Metrics
 ### Presentations (Sprint Reviews)
 #### Sprint 0 
 >Jan 28, 2026 - Feb 18, 2026 
-1. [Watch Deliverable 1 Presentation Video]() <a> https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%20Video%20.mp4 </a>
+1. Deliverable - 1
 
-2. [View Deliverable 1 Presentation Slides]() <a> https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%209.pptx </a>
+<br />1a.[Watch Deliverable 1 Presentation Video]() <a> https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%20Video%20.mp4 </a>
+<br />1b. [View Deliverable 1 Presentation Slides]() <a> https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%209.pptx </a>
 
 #### Sprint 1 
 >Feb 25, 2026 - Mar 11, 2026
+2. Deliverable - 2  
+<br />2a. [View Deliverable 2 Presentation]()<a id="raw-url" href="">Download Deliverable 2 Presentation ppt </a>
+<br />2b. [View Deliverable 2 Presentation video ]()<a id="raw-url" href="">Download Deliverable 2 Presentation video </a>
+<br />2c. [Watch Demo](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/mvp%20demo.mov) | <a id="raw-url" href="https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/mvp%20demo.mov">Click here to download mp4 File</a>  
+
+### Sprint Burndown Charts 
+
+1. [Sprint 1 Burndown Chart](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Burndown.jpeg)
+
+### Retrospectives
+
+1. [Sprint 1 Retrospective](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Retrospective.jpeg)
  
 
 ### Team Working Agreement
@@ -124,9 +140,10 @@ Artifacts: MD / HTML / JSON + Metrics
 ## Additional Project Artifacts
 
 ### Product Personas
-## 👤 Product Personas
 
-### Persona 1: AI Application Developer (Alex Johnson)
+### Persona 1: AI Application Developer (Alex Johnson) 
+[Alex Johnson](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Persona%201%20-%20ALEX.png)
+<br/>
 Builds AI chatbots using OpenAI APIs.  
 **Goals:** Automated safety testing, detect jailbreaks, ensure reliability before deployment.  
 **Pain Points:** Manual testing is slow, hard to track failures, lacks structured debugging insights.  
@@ -135,6 +152,8 @@ Builds AI chatbots using OpenAI APIs.
 ---
 
 ### Persona 2: Enterprise AI Safety & Compliance Engineer (Kate Sharma)
+[Kate Sharma](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Persona%202%20-%20kate.jpeg)
+<br/>
 Ensures AI systems meet enterprise safety and ethical standards.  
 **Goals:** Prevent unsafe outputs, enforce policy compliance, generate audit-ready reports.  
 **Pain Points:** No standardized red-teaming tools, difficult safety validation at scale.  
@@ -142,10 +161,22 @@ Ensures AI systems meet enterprise safety and ethical standards.
 
 ---
 
-### Persona 3: RAG System Engineer (Anthony Lee)
+### Persona 3: RAG System Engineer (Anthony)
+[Anthony Lee](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Persona%203%20-%20Anthony.jpeg)
+<br/> 
 Develops enterprise RAG-based AI assistants.  
 **Goals:** Prevent hallucinations, ensure grounded responses, improve reliability.  
 **Pain Points:** Hard to evaluate retrieval + generation quality together.  
 **How Agent Evaluation Lab Helps:** Provides RAG-specific tests for missing context and hallucination detection.
 
 
+### User Stories
+
+[View User Stories](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/user_stories.csv) 
+
+### Acceptance Criteria
+
+[View Acceptance Criteria](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Acceptance%20Criteria%20-%20MVP.xlsx) 
+### Application Test Cases 
+
+[View Test Cases](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Test%20Cases%20-%20MVP.xlsx) 
