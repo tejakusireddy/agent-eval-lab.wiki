@@ -1,6 +1,6 @@
 # Agent-eval-lab - Pace University Capstone Project
 
-***
+
 
 ## Project Description
 
@@ -9,8 +9,6 @@ It tests agents across safety, reliability, and behavioral scenarios using confi
 The system supports OpenAI models and HTTP-based agents (including RAG systems), applies predicate-based scoring (PASS, FAIL_MINOR, FAIL_CRITICAL), and generates audit-ready reports in JSON, Markdown, and HTML.
 Our MVP includes an interactive platform to configure evaluations, validate agent connectivity, run scenario bundles, monitor execution status, and download evidence artifacts for review and compliance.
 
-
-***
 
 ## Team Members
 
@@ -44,8 +42,6 @@ Our MVP includes an interactive platform to configure evaluations, validate agen
   </tr>
 </table>
 
-
-***
 
 ## Project Design
 
@@ -83,11 +79,9 @@ Artifacts: MD / HTML / JSON + Metrics
 ```
 
 
-***
-
 ### Languages and Tools
 
-## 🛠 Technologies Used  
+## Technologies Used  
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" title="Python 3.11"/>
@@ -99,9 +93,6 @@ Artifacts: MD / HTML / JSON + Metrics
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/json/json-original.svg" width="60" title="JSON"/>
 </p>
 
- 
-***
-
 
 ## CS691 - Spring 2026 Deliverables
 
@@ -110,9 +101,8 @@ Artifacts: MD / HTML / JSON + Metrics
 >Jan 28, 2026 - Feb 18, 2026 
 1. Deliverable - 1
 
-<br />1a.[Watch Deliverable 1 Presentation Video]() <a> https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%20Video%20.mp4 </a>
-<br />1b. [View Deliverable 1 Presentation Slides]() <a> https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%209.pptx </a>
-
+<br />1a.[Watch Deliverable 1 Presentation Video](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%20Video%20.mp4) 
+<br />1b. [View Deliverable 1 Presentation Slides](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%209.pptx) 
 #### Sprint 1 
 >Feb 25, 2026 - Mar 11, 2026
 2. Deliverable - 2  
@@ -132,9 +122,6 @@ Artifacts: MD / HTML / JSON + Metrics
 ### Team Working Agreement
 
 [Team Working Agreement ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Team_Working_Agreement.docx) 
-
-***
-
 
 ## Additional Project Artifacts
 
