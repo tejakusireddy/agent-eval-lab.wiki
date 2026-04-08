@@ -108,11 +108,17 @@ Artifacts: MD / HTML / JSON + Metrics
 2. Deliverable - 2  
 <br />2a. [View Deliverable 2 Presentation](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Presentation%202.pptx)
 <br />2b. [View Deliverable 2 Presentation video ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Presentation%20video%202)
-<br />2c. [Watch Demo](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/mvp%20demo.mov) | <a id="raw-url" href="https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/mvp%20demo.mov">Click here to download mp4 File</a>  
-
+<br />2c. [Watch Demo](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/mvp%20demo.mov)  
+>Mar 25, 2026 - Apr 8, 2026
+3. Deliverable - 3  
+<br />3a. [View Deliverable 3 Presentation](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%202/Agent%20Eval%20Lab.pdf)
+<br />3b. [View Deliverable 3 Presentation video ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%202/Presentation%20Video)
+<br />3c. [Watch Demo](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%202/DEMO.MOV) 
 ### Sprint Burndown Charts 
 
 1. [Sprint 1 Burndown Chart](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Burndown.jpeg)
+2. [Sprint 2 Burndown Chart](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%202/Retrospective.jpeg)
+
 
 ### Retrospectives
 
