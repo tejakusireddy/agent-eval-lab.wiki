@@ -123,14 +123,14 @@ Artifacts: MD / HTML / JSON + Metrics
 
 1. [Sprint 1 Burndown Chart](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Burndown.jpeg)
 2. [Sprint 2 Burndown Chart](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-2/Burndown%20chart.jpeg)
-3. [Sprint 3 Burndown Chart]()
+3. [Sprint 3 Burndown Chart](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-3/Burndown%20chart.jpeg)
 
 
 ### Retrospectives
 
 1. [Sprint 1 Retrospective](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Retrospective.jpeg)
 2. [Sprint 2 Retrospective](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-2/Retrospective.jpeg)
-3. [Sprint 3 Retrospective]()
+3. [Sprint 3 Retrospective](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-3/Retrospective.jpeg)
  
 
 ### Team Working Agreement
