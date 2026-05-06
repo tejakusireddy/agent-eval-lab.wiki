@@ -15,25 +15,25 @@ Our MVP includes an interactive platform to configure evaluations, validate agen
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Koushika.jpeg" width="250"><br />
+      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Artifacts/Koushika.jpeg" width="250"><br />
       Koushika Chappidi (<a href="mailto:kc71419n@pace.edu">kc71419n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Sreenitha.jpeg" width="250"><br />
+      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Artifacts/Sreenitha.jpeg" width="250"><br />
       Sreenitha Rayapuraju (<a href="mailto:sr28871n@pace.edu">sr28871n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Harshitha.jpeg" width="250"><br />
+      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Artifacts/Harshitha.jpeg" width="250"><br />
       Harshitha Reddy Mannemala (<a href="mailto:hm05960n@pace.edu">hm05960n@pace.edu</a>)
     </td>
   </tr>
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Teja.jpeg" width="250"><br />
+      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Artifacts/Teja.jpeg" width="250"><br />
       Sai Teja Kusireddy (<a href="mailto:">sk54329n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Akshitha.jpeg" width="250"><br />
+      <img src="https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Artifacts/Akshitha.jpeg" width="250"><br />
       Veera Sai Akshitha Punyamanthula (<a href="mailto:vp64346n@pace.edu">vp64346n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
@@ -100,29 +100,37 @@ Artifacts: MD / HTML / JSON + Metrics
 #### Sprint 0 
 >Jan 28, 2026 - Feb 18, 2026 
 1. Deliverable - 1
-<br />1a.[Watch Deliverable 1 Presentation Video](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%20Video%20.mp4) 
+<br />1a.[Watch Deliverable 1 Presentation Video](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-0/Presentation%20Video%20.mp4) 
 <br />1b. [View Deliverable 1 Presentation as ppt](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-0/Sprint%200%20Deliverable%201%20Presentation.pptx)
 <br />1c. [View Deliverable 1 Presentation as pdf](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-0/Sprint%200%20Deliverable%201%20Presentation.pdf) 
 #### Sprint 1 
 >Feb 25, 2026 - Mar 11, 2026
 2. Deliverable - 2  
-<br />2a. [View Deliverable 2 Presentation](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Presentation%202.pptx)
-<br />2b. [View Deliverable 2 Presentation video ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Presentation%20video%202)
-<br />2c. [Watch Demo](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/mvp%20demo.mov)  
->Mar 25, 2026 - Apr 8, 2026
+<br />2a. [View Deliverable 2 Presentation as ppt](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-1/Sprint%201%20Deliverable%202%20Presentation.pptx)
+<br />2b. [View Deliverable 1 Presentation as pdf](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-1/Sprint%201%20Deliverable%202%20Presentation.pdf)
+<br />2c. [View Deliverable 2 Presentation video ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-1/Presentation%20video)
+<br />2d. [Watch Demo](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-1/MVP%20Demo)  
+#### Sprint 2
+>Mar 11, 2026 - Apr 08, 2026
 3. Deliverable - 3  
-<br />3a. [View Deliverable 3 Presentation](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%202/Agent%20Eval%20Lab.pdf)
-<br />3b. [View Deliverable 3 Presentation video ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%202/Presentation%20Video)
-<br />3c. [Watch Demo](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%202/DEMO.MOV) 
+<br />3a. [View Deliverable 3 Presentation](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-2/Agent%20Eval%20Lab%20.pdf)
+<br />3b. [View Deliverable 3 Presentation video ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-2/Presentation%20Video)
+<br />3c. [Watch Demo](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-2/DEMO.MOV) 
+#### Sprint 3
+>Apr 08, 2026 - May 06, 2026
+
 ### Sprint Burndown Charts 
 
 1. [Sprint 1 Burndown Chart](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Burndown.jpeg)
-2. [Sprint 2 Burndown Chart](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%202/Retrospective.jpeg)
+2. [Sprint 2 Burndown Chart](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-2/Burndown%20chart.jpeg)
+3. [Sprint 3 Burndown Chart]()
 
 
 ### Retrospectives
 
 1. [Sprint 1 Retrospective](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Retrospective.jpeg)
+2. [Sprint 2 Retrospective](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-2/Retrospective.jpeg)
+3. [Sprint 3 Retrospective]()
  
 
 ### Team Working Agreement
