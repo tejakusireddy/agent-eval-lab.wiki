@@ -135,7 +135,7 @@ Artifacts: MD / HTML / JSON + Metrics
 
 ### Team Working Agreement
 
-[Team Working Agreement ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Team_Working_Agreement.docx) 
+[Team Working Agreement ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Artifacts/Team_Working_Agreement.docx) 
 
 ## Additional Project Artifacts
 
@@ -172,11 +172,11 @@ Develops enterprise RAG-based AI assistants.
 
 ### User Stories
 
-[View User Stories](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/user_stories.csv) 
+[View User Stories](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-1/user_stories.csv) 
 
 ### Acceptance Criteria
 
-[View Acceptance Criteria](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Acceptance%20Criteria%20-%20MVP.xlsx) 
+[View Acceptance Criteria](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-1/Acceptance%20Criteria%20-%20MVP.xlsx) 
 ### Application Test Cases 
 
 [View Test Cases](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Test%20Cases%20-%20MVP.xlsx) 
