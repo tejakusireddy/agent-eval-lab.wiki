@@ -179,4 +179,4 @@ Develops enterprise RAG-based AI assistants.
 [View Acceptance Criteria](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-1/Acceptance%20Criteria%20-%20MVP.xlsx) 
 ### Application Test Cases 
 
-[View Test Cases](https://github.com/tejakusireddy/agent-eval-lab/blob/main/sprint1/Test%20Cases%20-%20MVP.xlsx) 
+[View Test Cases](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Artifacts/Test%20Cases%20.xlsx) 
