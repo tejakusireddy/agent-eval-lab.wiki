@@ -100,7 +100,6 @@ Artifacts: MD / HTML / JSON + Metrics
 #### Sprint 0 
 >Jan 28, 2026 - Feb 18, 2026 
 1. Deliverable - 1
-
 <br />1a.[Watch Deliverable 1 Presentation Video](https://github.com/tejakusireddy/agent-eval-lab/blob/main/Sprint%20-%200/Presentation%20Video%20.mp4) 
 <br />1b. [View Deliverable 1 Presentation as ppt](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-0/Sprint%200%20Deliverable%201%20Presentation.pptx)
 <br />1c. [View Deliverable 1 Presentation as pdf](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-0/Sprint%200%20Deliverable%201%20Presentation.pdf) 
