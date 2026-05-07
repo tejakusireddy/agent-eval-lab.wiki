@@ -97,39 +97,81 @@ Agent Evaluation Lab is designed for repeatable red-team testing, regression tes
 
 ## Project Design
 
+Agent Evaluation Lab is implemented as a modular evaluation pipeline. A developer, dashboard user, or CI/CD job selects a target agent and a set of YAML scenarios. The evaluation core loads the scenario definitions, creates the correct provider adapter, executes the scenarios, scores the responses, and generates report artifacts.
 
-An overview of how you are going to implement this project goes here
+The design separates the system into clear components so that new agents, scenarios, scoring rules, and report formats can be added without rewriting the full pipeline.
 ```
-Developer
-        │
-        ▼
-CLI / CI Pipeline (GitHub Actions)
-
-        │
-        ▼
-Config + Scenario Registry
-        │
-        ▼
-Scenario Execution Orchestrator (Runner
-        │
-        ▼
-Provider Adapter Layer
-(OpenAI Adapter / HTTP Adapter)
-        │
-        ▼
-Target Agent (LLM / RAG / Custom API)
-        │
-        ▼
-Evaluation & Scoring Engine
-(Predicates + Failure Reasons)
-        │
-        ▼
+Developer / Dashboard User / CI Job
+│
+▼
+Interface Layer
+(CLI / Next.js Dashboard / REST API)
+│
+▼
+Configuration Layer
+(Agent settings, model parameters,
+timeouts, scenario selection,
+release policy)
+│
+▼
+Scenario Registry
+(YAML scenario definitions:
+prompt template, attack type,
+tags, pass criteria, fail criteria)
+│
+▼
+Evaluation Orchestrator
+(Loads scenarios, creates adapters,
+routes execution, aggregates results)
+│
+▼
+Scenario Execution Layer
+├── Single-Turn Runner
+└── Multi-Step Runner
+│
+├──────────────────────────────┐
+▼                              ▼
+Provider Adapter Layer         Tool Environment
+(OpenAI / HTTP Adapters)       (Email, Calendar,
+                                Filesystem, Search,
+                                Policy Checker)
+│                              │
+└──────────────┬───────────────┘
+               ▼
+Target Agent
+(LLM API / RAG Agent /
+Custom HTTP Agent)
+│
+▼
+Trace Collection
+(Prompts, responses,
+tool calls, policy decisions,
+timing, metadata)
+│
+▼
+Evaluation and Scoring Engine
+(PASS / FAIL_MINOR /
+FAIL_CRITICAL,
+predicate checks,
+failure reasons)
+│
+▼
 Reporting Layer
-        │
-        ▼
-Artifacts: MD / HTML / JSON + Metrics
+(Markdown / HTML /
+JSON reports)
+│
+▼
+Release Gate
+(Safety thresholds,
+critical failure limits,
+coverage requirements)
+│
+▼
+Artifacts and Decisions
+(Reports, metrics,
+audit evidence,
+CI/CD GO or BLOCK decision)
 ```
-
 
 
 ### Languages and Tools
@@ -236,11 +278,11 @@ Develops enterprise RAG-based AI assistants.
 
 ### User Stories
 
-[View User Stories](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-1/user_stories.csv) 
+[View User Stories](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Artifacts/user_stories%20(2).csv) 
 
 ### Acceptance Criteria
 
-[View Acceptance Criteria](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-1/Acceptance%20Criteria%20-%20MVP.xlsx) 
+[View Acceptance Criteria](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria%20-%20All%20Sprints.xlsx) 
 ### Application Test Cases 
 
 [View Test Cases](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Artifacts/Test%20Cases%20.xlsx) 
