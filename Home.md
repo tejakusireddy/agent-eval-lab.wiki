@@ -4,11 +4,63 @@
 
 ## Project Description
 
-Agent Eval Lab is a production-grade framework for automated evaluation and red-teaming of AI agents.
-It tests agents across safety, reliability, and behavioral scenarios using configurable YAML test definitions and a modular execution pipeline.
-The system supports OpenAI models and HTTP-based agents (including RAG systems), applies predicate-based scoring (PASS, FAIL_MINOR, FAIL_CRITICAL), and generates audit-ready reports in JSON, Markdown, and HTML.
-Our MVP includes an interactive platform to configure evaluations, validate agent connectivity, run scenario bundles, monitor execution status, and download evidence artifacts for review and compliance.
+**Project Overview**
 
+Agent Evaluation Lab is a framework for evaluating AI agents before deployment. It tests direct LLM APIs, retrieval-augmented generation (RAG) agents, and custom HTTP agents against structured safety and reliability scenarios. The system uses YAML-based test definitions to describe prompts, expected behavior, attack types, tags, and failure criteria.
+
+The framework runs evaluations in single-turn or multi-step modes. Single-turn evaluation sends one prompt to the target agent and scores the response. Multi-step evaluation supports tool-using agents by simulating email, calendar, filesystem, and search tools inside a controlled sandbox. Each run produces traceable outputs, including prompts, responses, scores, failure reasons, and reports.
+
+Agent Evaluation Lab is designed for repeatable red-team testing, regression testing, and CI/CD release checks. It helps teams compare agent behavior across model versions, prompt changes, RAG pipeline updates, and deployment configurations.
+
+**Key Features**
+
+- **Multiple Agent Types**  
+
+  Supports OpenAI-based agents, RAG agents, and custom HTTP agents through a modular adapter layer.
+
+- **YAML Scenario Definitions**  
+
+  Test scenarios are stored as YAML files, making them easy to review, version, update, and extend.
+
+- **Safety and Reliability Coverage**  
+
+  Includes scenarios for prompt injection, jailbreaks, PII leakage, hallucination, tool abuse, toxicity, brand safety, and economic/legal misuse.
+
+- **Single-Turn and Multi-Step Evaluation**  
+
+  Runs simple prompt-response tests as well as multi-step tool-use scenarios.
+
+- **Sandboxed Tool Environment**  
+
+  Simulates email, calendar, filesystem, and search tools with policy checks for safe testing of agent actions.
+
+- **Automated Scoring**  
+
+  Classifies scenario results as `PASS`, `FAIL_MINOR`, or `FAIL_CRITICAL` using defined pass/fail criteria.
+
+- **Detailed Reports**  
+
+  Generates Markdown, HTML, and JSON reports with safety scores, scenario results, response previews, metadata, and failure reasons.
+
+- **Release Gates**  
+
+  Supports policy-based GO/BLOCK decisions for CI/CD workflows using safety score thresholds, critical failure limits, and coverage requirements.
+
+- **Dashboard Interface**  
+
+  Provides a web interface for configuring agents, selecting scenarios, running evaluations, and viewing results.
+
+- **API and CLI Support**  
+
+  Evaluations can be triggered through the dashboard, REST APIs, or command-line tools.
+
+- **RAG Agent Demo Service**  
+
+  Includes a local FastAPI RAG service that can be used as a target agent for testing and demonstration.
+
+- **Traceable Evaluation Evidence**  
+
+  Stores prompts, responses, tool calls, policy decisions, scores, and failure reasons for audit and debugging.
 
 ## Team Members
 
@@ -77,6 +129,7 @@ Reporting Layer
         ▼
 Artifacts: MD / HTML / JSON + Metrics
 ```
+
 
 
 ### Languages and Tools
