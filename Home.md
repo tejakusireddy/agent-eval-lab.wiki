@@ -128,7 +128,8 @@ Artifacts: MD / HTML / JSON + Metrics
 #### Sprint 3
 >Apr 08, 2026 - May 06, 2026
 4. Deliverable - 4  
-<br />4a. [View Deliverable 4 Presentation](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-2/Agent%20Eval%20Lab%20.pdf)
+<br />4a. [View Deliverable 4 Presentation as ppt](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-3/Final%20Presentation.pptx)
+<br />4b. [View Deliverable 4 Presentation as pdf](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-3/FinalPresentation.pdf)
 <br />4b. [View Deliverable 4 Presentation video ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-3/FinalPresentationVideo)
 <br />4c. [Watch Demo](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-3/Demo)
 ### Sprint Burndown Charts 
