@@ -99,10 +99,7 @@ Artifacts: MD / HTML / JSON + Metrics
 [View Deployment Manual](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/AdditionalDoc/Deployment_Manual.docx) | [View Deployment Manual as PDF](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/AdditionalDoc/Deployment_Manual.pdf)
 
 #### Agent Eval Technical Paper
-
-[View Technical Paper as PDF]() | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Technical%20Paper/RippleWealth%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
-
-
+[View Technical Paper as PDF](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/AdditionalDoc/Technical%20paper.pdf) 
 ## CS691 - Spring 2026 Deliverables
 
 ### Presentations (Sprint Reviews)
