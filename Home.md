@@ -95,7 +95,7 @@ Artifacts: MD / HTML / JSON + Metrics
 
 #### Deployment Manual
 
-[View Deployment Manual](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/AdditionalDoc/Deployment_Manual.docx) | [View Deployment Manual as PDF](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/AdditionalDoc/Deployment_Manual.pdf)
+[View Deployment Manual as PDF](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/AdditionalDoc/Deployment_Manual%20.pdf)
 
 #### Agent Eval Technical Paper
 [View Technical Paper as PDF](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/AdditionalDoc/Technical%20paper.pdf) 
