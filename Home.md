@@ -92,6 +92,15 @@ Artifacts: MD / HTML / JSON + Metrics
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="60" title="HTML5"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/json/json-original.svg" width="60" title="JSON"/>
 </p>
+### Application Manuals
+
+#### Deployment Manual
+
+[View Deployment Manual](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/AdditionalDoc/Deployment_Manual.docx) | [View Deployment Manual as PDF](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/AdditionalDoc/Deployment_Manual.pdf)
+
+#### Agent Eval Technical Paper
+
+[View Technical Paper as PDF]() | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Technical%20Paper/RippleWealth%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 
 
 ## CS691 - Spring 2026 Deliverables
@@ -120,7 +129,7 @@ Artifacts: MD / HTML / JSON + Metrics
 >Apr 08, 2026 - May 06, 2026
 4. Deliverable - 4  
 <br />4a. [View Deliverable 4 Presentation](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-2/Agent%20Eval%20Lab%20.pdf)
-<br />4b. [View Deliverable 4 Presentation video ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-2/Presentation%20Video)
+<br />4b. [View Deliverable 4 Presentation video ](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-3/FinalPresentationVideo)
 <br />4c. [Watch Demo](https://github.com/tejakusireddy/agent-eval-lab/blob/main/ProjectDocs/Sprint-3/Demo)
 ### Sprint Burndown Charts 
 
