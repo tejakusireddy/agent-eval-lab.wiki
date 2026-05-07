@@ -92,7 +92,6 @@ Artifacts: MD / HTML / JSON + Metrics
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="60" title="HTML5"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/json/json-original.svg" width="60" title="JSON"/>
 </p>
-### Application Manuals
 
 #### Deployment Manual
 
